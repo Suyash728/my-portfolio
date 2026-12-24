@@ -1,133 +1,69 @@
-%-------------------------------------------------------------------------------
-%  Suyash Satish Kerkar — ATS-Compliant Modern Tech Resume
-%  Optimized for Mumbai/Navi Mumbai MNCs & Remote Indian AI Startups
-%  Format: Strictly 1 A4 Page | Modern Inter Sans | High White Space | Zero Tables
-%-------------------------------------------------------------------------------
+% Compile with XeLaTeX or Tectonic. Install Liberation Sans or Arial.
 \documentclass[a4paper,11pt]{article}
+\usepackage[margin=15mm]{geometry}
+\usepackage{fontspec}
+\IfFontExistsTF{Liberation Sans}{\setmainfont{Liberation Sans}}{\setmainfont{Arial}}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdfauthor={Suyash Kerkar},pdftitle={Suyash Kerkar - AI Engineer}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
 
-\usepackage[T1]{fontenc}
-\usepackage[sfdefault]{inter}
-\usepackage{microtype}
-\linespread{1.04}
-\usepackage[hidelinks]{hyperref}
-\usepackage{titlesec}
-\usepackage{enumitem}
-\usepackage{xcolor}
-\usepackage{fancyhdr}
-\usepackage[left=1.5cm,right=1.5cm,top=1.4cm,bottom=1.4cm]{geometry}
-\usepackage{iftex}
-
-\ifPDFTeX
-  \input{glyphtounicode}
-  \pdfgentounicode=1
-\fi
-
-\definecolor{navy}{HTML}{1F3864}
-\definecolor{rulegrey}{HTML}{7D7A72}
-\definecolor{RULEGREY}{HTML}{7D7A72}
-\definecolor{NAVY}{HTML}{1F3864}
-
-\pagestyle{fancy}
-\fancyhf{}
-\renewcommand{\headrulewidth}{0pt}
-\flushbottom
-\raggedright
-\urlstyle{same}
-
-%---------- SECTION HEADINGS ----------
-\titleformat{\section}
-  {\normalfont\bfseries\color{navy}\normalsize}
-  {}{0em}{\MakeUppercase}[\color{rulegrey}\titlerule]
-\titlespacing*{\section}{0pt}{10.5pt plus 2pt minus 1.5pt}{4pt plus 1pt}
-
-%---------- CUSTOM LIST COMMANDS ----------
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.14in,label=\textbullet,topsep=2pt plus 1pt,itemsep=2pt plus 1pt,parsep=0pt]}
-\newcommand{\resumeItemListEnd}{\end{itemize}}
-
-\newcommand{\resumeSkillListStart}{\begin{itemize}[leftmargin=0.14in,label=\textbullet,topsep=2pt plus 1pt,itemsep=2pt plus 1pt,parsep=0pt]}
-\newcommand{\resumeSkillListEnd}{\end{itemize}}
+\newcommand{\cvName}[1]{\par\vspace{0bp}{\fontsize{21bp}{24bp}\selectfont\centering\bfseries #1\par}}
+\newcommand{\cvRole}[1]{\par\vspace{2bp}{\fontsize{12bp}{15bp}\selectfont\centering\bfseries #1\par}}
+\newcommand{\cvContact}[1]{\par\vspace{1bp}{\fontsize{10bp}{12bp}\selectfont\centering #1\par}}
+\newcommand{\cvHead}[1]{\par\vspace{11bp}{\fontsize{13bp}{16bp}\selectfont\raggedright\bfseries #1\par}}
+\newcommand{\cvBody}[1]{\par\vspace{3bp}{\fontsize{10.5bp}{13bp}\selectfont\raggedright #1\par}}
+\newcommand{\cvSkill}[1]{\par\vspace{2bp}{\fontsize{10.5bp}{13bp}\selectfont\raggedright #1\par}}
+\newcommand{\cvEntry}[1]{\par\vspace{6bp}{\fontsize{11bp}{14bp}\selectfont\raggedright #1\par}}
+\newcommand{\cvBullet}[1]{\par\vspace{2.5bp}{\fontsize{10.5bp}{13bp}\selectfont\raggedright\hangindent=13bp\hangafter=1\makebox[13bp][l]{\hspace{2bp}\textbullet} #1\par}}
+\newcommand{\cvDegree}[1]{\par\vspace{4bp}{\fontsize{10.5bp}{13bp}\selectfont\raggedright #1\par}}
 
 \begin{document}
+\cvName{Suyash Kerkar}
+\cvRole{AI Engineer}
+\cvContact{Navi Mumbai, Maharashtra\enspace{}|\enspace{}+91 93567 36974\enspace{}|\enspace{}\href{mailto:suyashkerkar642005@gmail.com}{suyashkerkar642005@gmail.com}}
+\cvContact{\href{https://www.linkedin.com/in/suyashkerkar}{linkedin.com/in/suyashkerkar}\enspace{}|\enspace{}\href{https://github.com/Suyash728}{github.com/Suyash728}\enspace{}|\enspace{}\href{https://my-portfolio-mu-roan-75.vercel.app}{my-portfolio-mu-roan-75.vercel.app}}
 
-%---------- HEADING ----------
-\begin{center}
-  {\LARGE\bfseries\color{navy} SUYASH SATISH KERKAR} \\ \vspace{2.5pt}
-  \small Navi Mumbai, MH (Mumbai MMR \& Remote) \hspace{4pt}$|$\hspace{4pt} +91-9356736974 \hspace{4pt}$|$\hspace{4pt} \href{mailto:suyashkerkar642005@gmail.com}{suyashkerkar642005@gmail.com} \\ \vspace{1.5pt}
-  \small \href{https://linkedin.com/in/suyashkerkar}{\color{navy}linkedin.com/in/suyashkerkar} \hspace{4pt}$|$\hspace{4pt} \href{https://github.com/Suyash728}{\color{navy}github.com/Suyash728} \hspace{4pt}$|$\hspace{4pt} \href{https://my-portfolio-mu-roan-75.vercel.app}{\color{navy}my-portfolio-mu-roan-75.vercel.app}
-\end{center}
+\cvHead{Professional Summary}
+\cvBody{Final-year B.E. student in AI and Data Science (2027). Won two hackathons building Python APIs that use large language models (LLMs) to detect job scams and answer questions about medical records.}
 
-%---------- SUMMARY ----------
-\section{Summary}
-Final-year B.E. in AI \& Data Science (2027) \& CodeFusion '26 Winner building deterministic full-stack AI systems, local LLM pipelines, and RAG architectures with Next.js, FastAPI, and PostgreSQL.
+\cvHead{Technical Skills}
+\cvSkill{\textbf{Languages}\enspace{}Python, SQL, TypeScript, JavaScript, Bash}
+\cvSkill{\textbf{AI \& ML}\enspace{}PyTorch, scikit-learn, Hugging Face, LangGraph, LoRA, embeddings, LLM evaluation}
+\cvSkill{\textbf{Backend \& Data}\enspace{}FastAPI, REST APIs, PostgreSQL, pgvector, Supabase, Next.js}
+\cvSkill{\textbf{Inference}\enspace{}vLLM, llama.cpp, Ollama, CUDA, quantization, Model Context Protocol (MCP)}
+\cvSkill{\textbf{Engineering}\enspace{}Git, Linux, Docker, GitHub Actions, pytest}
 
-%---------- EDUCATION ----------
-\section{Education}
-\noindent\textbf{Terna Engineering College (Mumbai University)} \hfill Navi Mumbai, MH \\
-\textit{B.E. in Artificial Intelligence \& Data Science} \hfill \textit{2024 -- May 2027}
-\resumeItemListStart
-  \item \textbf{Relevant Coursework:} Deep Learning, AI, NLP, Blockchain, DSA, Big Data Analytics, DBMS
-\resumeItemListEnd
-\vspace{3.5pt plus 1.5pt minus 1pt}
-% TODO: Add CGPA if >= 7.5
-\noindent\textbf{Yashwantrao Bhonsale Polytechnic} --- \textit{Diploma in Computer Engineering} (\textbf{87.7\%}) \hfill \textit{2021 -- 2024} \\ \vspace{3.5pt plus 1.5pt minus 1pt}
-\noindent\textbf{St.\ Francis Xavier's High School} --- \textit{SSC} (\textbf{86.6\%}) \hfill \textit{2021}
+\cvHead{Experience}
+\cvEntry{\textbf{Career Center}\enspace{}|\enspace{}Web Developer (Part-time)\enspace{}|\enspace{}2025 – Present}
+\cvBullet{Built and now maintain \href{https://careercenter.in}{careercenter.in} using React, TypeScript and Vite on Cloudflare Pages.}
+\cvBullet{Automated sitemap validation and colour contrast checks for 20 text and background combinations.}
+\cvEntry{\textbf{Softmusk Solutions Pvt. Ltd.}\enspace{}|\enspace{}Python Full Stack Developer Intern\enspace{}|\enspace{}Jun 2023 – Aug 2023}
+\cvBullet{Developed Python backend modules and wrote SQL queries for web applications.}
 
-%---------- TECHNICAL SKILLS ----------
-\section{Technical Skills}
-\resumeSkillListStart
-  \item \textbf{Languages \& Core:} Python, TypeScript, JavaScript, SQL, Java, C++, Solidity $|$ DSA, OOP, DBMS
-  \item \textbf{Local AI \& Inference:} vLLM, Ollama, NVFP4/FP8 Quantization, KV Cache, Hugging Face, ComfyUI
-  \item \textbf{GenAI, NLP \& ML:} RAG, Agentic AI, LangChain, BioBERT, Scikit-Learn, Gemini \& Groq APIs, OCR
-  \item \textbf{Full-Stack \& APIs:} Next.js, React.js, Tailwind CSS, FastAPI, Node.js, REST APIs, Rate Limiting
-  \item \textbf{Data \& Cloud:} PostgreSQL (pgvector), Supabase, MySQL, Git, Linux, Vercel, Cloudflare, Railway
-\resumeSkillListEnd
+\cvHead{Projects}
+\cvEntry{\textbf{Job Fraud Check}\enspace{}|\enspace{}\href{https://github.com/WST2002/job-fraud-check}{github.com/WST2002/job-fraud-check}}
+\cvBullet{Built a FastAPI service that combines fraud rules with predictions from Qwen3.5-2B fine-tuned using LoRA. Added a Next.js interface that highlights suspicious phrases.}
+\cvBullet{On 242 held-out postings, the team’s model caught 100 of 108 scams. Fraud recall rose from 0.9\% to 92.6\% after fine-tuning, with 87.6\% overall accuracy.}
+\cvEntry{\textbf{MediSync}\enspace{}|\enspace{}\href{https://github.com/Suyash728/MediSync}{github.com/Suyash728/MediSync}}
+\cvBullet{Built a retrieval-augmented generation (RAG) API using 768-dimensional Gemini embeddings and pgvector. The API answers questions in 11 languages and cites the medical records it retrieves.}
+\cvBullet{Set a similarity threshold so the API declines to answer when no relevant record is found.}
+\cvEntry{\textbf{Local AI Inference Platform}\enspace{}|\enspace{}Python, Linux, CUDA}
+\cvBullet{Routed requests to llama.cpp, Ollama and vLLM through a single OpenAI-compatible API.}
+\cvBullet{Implemented a lease to limit inference to one server at a time on a 16 GB GPU. Used pytest to verify that the router waits for active requests before switching servers.}
 
-%---------- EXPERIENCE ----------
-\section{Experience}
-\noindent\textbf{Career Center} --- \textit{Web \& Growth Associate (Part-Time)}, Navi Mumbai \hfill \textit{2025 -- Present}
-\resumeItemListStart
-  \item Maintain Next.js + Cloudflare Pages site, ranking page-one on Google for admissions.
-  \item Manage Google \& Meta Ads funnels across keyword targeting and budgets.
-\resumeItemListEnd
-\vspace{3.5pt plus 1.5pt minus 1pt}
-\noindent\textbf{Softmusk Solutions Pvt.\ Ltd.} --- \textit{Python Developer Intern}, Sawantwadi \hfill \textit{Jun -- Aug 2023}
-\resumeItemListStart
-  \item Built Python backend modules, SQL queries, and web workflows in agile sprints.
-\resumeItemListEnd
+\cvHead{Education}
+\cvDegree{\textbf{B.E. in Artificial Intelligence and Data Science}\enspace{}|\enspace{}Expected 2027}
+\cvSkill{Terna Engineering College, Navi Mumbai\enspace{}|\enspace{}University of Mumbai}
+\cvDegree{\textbf{Diploma in Computer Engineering}\enspace{}|\enspace{}2024\enspace{}|\enspace{}87.7\%}
+\cvSkill{YBIT, Sawantwadi\enspace{}|\enspace{}Maharashtra State Board of Technical Education (MSBTE)}
 
-%---------- PROJECTS ----------
-\section{Projects}
-\noindent\textbf{MediSync 2.0} $|$ {\small\textit{Next.js, TypeScript, FastAPI, pgvector, Gemini}} ({\small\textbf{1st Prize, CodeFusion '26}}) \hfill {\small\href{https://github.com/Suyash728/MediSync}{\color{navy}GitHub}}
-\resumeItemListStart
-  \item Built ABDM health records PWA with OCR, RBAC, audit logs, and 11-language RAG.
-  \item Enforced deterministic drug checks so LLMs cite records with zero hallucination.
-\resumeItemListEnd
-\vspace{3.5pt plus 1.5pt minus 1pt}
-\noindent\textbf{AeroMed India} $|$ {\small\textit{Next.js, FastAPI, Python, Scikit-Learn}} ({\small\textit{INNOVATE '26 Ongoing}}) \hfill {\small\href{https://github.com/Suyash728/aeromed-india}{\color{navy}GitHub}}
-\resumeItemListStart
-  \item Built ER respiratory surge forecasting ($R^2 = 0.988$) with statutory CAQM triggers.
-  \item Automated multilingual hospital triage alerts across 12 Indian languages on Next.js + FastAPI.
-\resumeItemListEnd
-\vspace{3.5pt plus 1.5pt minus 1pt}
-\noindent\textbf{TrustLayer} $|$ {\small\textit{Python, AST Static Analysis, mutmut}} \hfill {\small\href{https://github.com/Suyash728/trustlayer}{\color{navy}GitHub}}
-\resumeItemListStart
-  \item Built a local-first Python CLI using AST analysis to catch hallucinated library APIs.
-  \item Automated \texttt{mutmut} line-mutation runs to verify AI-generated unit tests catch logic bugs.
-\resumeItemListEnd
-\vspace{3.5pt plus 1.5pt minus 1pt}
-\noindent\textbf{KisanChain} $|$ {\small\textit{Solidity, Polygon Amoy, FastAPI, Supabase}}
-\resumeItemListStart
-  \item Built smart-contract crop escrow settlement on Polygon Amoy for farm-to-retail pricing.
-  \item Engineered a FastAPI anomaly-scoring oracle to validate IoT cold-chain sensor telemetry.
-\resumeItemListEnd
-
-%---------- ACHIEVEMENTS ----------
-\section{Achievements \& Leadership}
-\resumeItemListStart
-  \item \textbf{1st Prize} --- CodeFusion 2026 National Challenge (Marwadi University $\times$ HackerRank).
-  \item \textbf{Published Author} --- \textit{IJIRCEE} (2024): ESP32 + GPS/GSM IoT Tracker.
-  \item \textbf{National Finalist} --- Dataverse 2026 (SCIT Pune) \& Vibe2Ship $\cdot$ Build in AI.
-  \item \textbf{1st Prize} --- College Coding (2023) $\cdot$ \textbf{Runner-up} --- Inter-College Project Competition (2024).
-\resumeItemListEnd
-
+\cvHead{Achievements}
+\cvBullet{\textbf{1st Place}\enspace{}|\enspace{}AI BuildFest 2026 (Frontend Arena)\enspace{}|\enspace{}Job Fraud Check}
+\cvBullet{\textbf{1st Place}\enspace{}|\enspace{}CodeFusion 2026 National Innovation Challenge\enspace{}|\enspace{}MediSync}
+\cvBullet{\textbf{1st Place}\enspace{}|\enspace{}College Coding Competition, 2023}
 \end{document}
